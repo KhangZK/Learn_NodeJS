@@ -1,0 +1,33 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --inspect ./src/index.js",
+    "watch": "sass --watch src/resources/scss:src/public/css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KhangZK/NodeJS_F8.git"
+  },
+  "keywords": [
+    "nodejs"
+  ],
+  "author": "Khang",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KhangZK/NodeJS_F8/issues"
+  },
+  "homepage": "https://github.com/KhangZK/NodeJS_F8#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.10",
+    "sass": "^1.92.1"
+  }
+}
